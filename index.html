@@ -67,7 +67,7 @@
   .hero .facts span::before{content:"●"; color:var(--ember); margin-right:8px; font-size:.6em; vertical-align:middle}
   .hero-logo{filter:drop-shadow(0 20px 50px rgba(224,134,47,.18))}
   @media (max-width:860px){
-    .hero{padding:28px 0 44px}
+    .hero{padding:18px 0 44px}
     .hero .wrap{grid-template-columns:1fr; gap:8px}
     .hero-logo{order:-1; max-width:230px; margin:0 auto}
     .hero .copy{text-align:center}
@@ -184,9 +184,15 @@
 
   /* Mobile sticky order bar */
   .mbar{display:none}
+  .menu-cta{display:none}
+  @media (max-width:860px){
+    .menu-cta{display:flex; order:-2; width:100%; font-size:1.1rem; padding:1.1em 1.4em; background:var(--ember); color:var(--bg); box-shadow:0 10px 30px rgba(224,134,47,.35)}
+    .menu-cta:hover{background:#f0973f}
+  }
   @media (max-width:760px){
     .mbar{display:flex; gap:10px; position:fixed; left:0; right:0; bottom:0; z-index:45; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:rgba(14,12,10,.95); backdrop-filter:blur(10px); border-top:1px solid var(--line)}
-    .mbar .btn{flex:1}
+    .mbar .btn{flex:1; padding-left:.6em; padding-right:.6em}
+    .mbar .btn-menu{background:var(--ember); color:var(--bg)}
     .top .btn{display:none}
   }
 
@@ -215,7 +221,7 @@
 </head>
 <body>
 
-<div class="ribbon">Apna Lahori Kebabish is now <b>My Kebabish</b> — same kitchen, same chefs, same recipes.</div>
+<div class="ribbon">Apna Lahori Kebabish is now <b>My Kebabish</b> — same family, same kitchen, same recipes.</div>
 
 <header class="top">
   <div class="wrap">
@@ -230,6 +236,7 @@
 <main id="top">
   <section class="hero">
     <div class="wrap">
+      <a class="btn menu-cta" href="#menu">See our menu<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
       <div class="copy">
         <div class="eyebrow">Halal · Cheetham Hill, Manchester</div>
         <h1>King of <em>the Grill.</em></h1>
@@ -321,8 +328,9 @@
       <div>
         <div class="eyebrow">Our story</div>
         <h2>From Apna Lahori Kebabish to My Kebabish</h2>
-        <p>For years Cheetham Hill has known us as Apna Lahori Kebabish, the yellow menu, the grill out front and the karahi that keeps people coming back. We've grown up, and we've taken a new name to match: <b style="color:var(--cream)">My Kebabish</b>.</p>
-        <p>Nothing that matters has changed. It's the same address, the same phone number, the same chefs at the grill and the same Lahori recipes. Your usual order is still your usual order.</p>
+        <p>It started with my dad. He worked as a chef for many years before he bought this restaurant, and he's been running it for more than 12 years. We're a family restaurant, and we always will be.</p>
+        <p>For most of that time Cheetham Hill has known us as Apna Lahori Kebabish. Now we've taken a new name: <b style="color:var(--cream)">My Kebabish</b>.</p>
+        <p>Nothing that matters has changed. It's the same address, the same phone number, the same family in the kitchen and the same Lahori recipes. Your usual order is still your usual order.</p>
       </div>
       <div class="timeline">
         <div class="old">Apna Lahori<br>Kebabish</div>
@@ -388,8 +396,9 @@
 </footer>
 
 <div class="mbar">
+  <a class="btn btn-menu" href="#menu">Menu</a>
   <a class="btn btn-cream" href="#" data-deliver>Delivery</a>
-  <a class="btn btn-ghost" href="tel:01618329786">Call to collect</a>
+  <a class="btn btn-ghost" href="tel:01618329786">Collect</a>
 </div>
 
 <div class="sheet-bg" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
