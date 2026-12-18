@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Menu | My Kebabish, Cheetham Hill, Manchester</title>
+<meta name="description" content="The full My Kebabish menu: grills, kebabs, karahi, curries, biryani, naan, desserts and drinks. Halal. 150 Cheetham Hill Road, Manchester.">
+<link rel="canonical" href="https://mykebabish.co.uk/menu/">
+<meta name="theme-color" content="#0e0c0a">
+<meta property="og:title" content="Menu | My Kebabish">
+<meta property="og:description" content="Grills, kebabs, karahi, curries & biryani. Halal, Cheetham Hill, Manchester.">
+<meta property="og:image" content="https://mykebabish.co.uk/assets/share.jpg">
+<meta property="og:url" content="https://mykebabish.co.uk/menu/">
+<link rel="icon" href="../assets/logo-round.png">
+<link rel="apple-touch-icon" href="../assets/logo-round.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0e0c0a; --bg-2:#15120f; --card:#1c1814; --line:#2e2822;
+    --cream:#f2e4c4; --cream-2:#e6d3a8; --muted:#a89c86; --ember:#e0862f; --red:#9b2f24;
+    --serif:"DM Serif Display", Georgia, serif;
+    --sans:"Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth; scroll-padding-top:120px}
+  body{margin:0; background:var(--bg); color:var(--cream); font-family:var(--sans); line-height:1.45; -webkit-font-smoothing:antialiased}
+  .wrap{max-width:760px; margin:0 auto; padding:0 18px}
+  a{color:inherit}
+
+  header.hd{text-align:center; padding:26px 0 8px;
+    background:radial-gradient(500px 260px at 50% 30%, rgba(224,134,47,.16), transparent 70%)}
+  header.hd img{width:190px; margin:0 auto; display:block}
+  header.hd p{margin:10px 0 0; color:var(--muted); font-size:.85rem}
+  header.hd p b{color:var(--cream-2); font-weight:500}
+
+  /* sticky bar: search + categories */
+  .bar{position:sticky; top:0; z-index:20; background:rgba(14,12,10,.94); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); padding:10px 0 0}
+  .search{display:flex; align-items:center; gap:8px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:0 12px; margin-bottom:10px}
+  .search svg{width:18px; height:18px; color:var(--muted); flex:none}
+  .search input{flex:1; background:none; border:0; outline:0; color:var(--cream); font:500 16px var(--sans); padding:11px 0}
+  .search input::placeholder{color:var(--muted)}
+  .cats{display:flex; gap:8px; overflow-x:auto; padding-bottom:10px; scrollbar-width:none}
+  .cats::-webkit-scrollbar{display:none}
+  .cats a{flex:none; text-decoration:none; font-size:.82rem; font-weight:600; padding:.5em .95em; border-radius:999px; border:1px solid var(--line); color:var(--cream-2); white-space:nowrap}
+  .cats a.on{background:var(--cream); color:var(--bg); border-color:var(--cream)}
+
+  section.cat{padding:22px 0 6px}
+  .cat h2{font-family:var(--serif); font-weight:400; font-size:1.75rem; margin:0; line-height:1.1}
+  .cat .note{color:var(--muted); font-size:.82rem; margin:4px 0 0}
+  .cat .cols{display:flex; justify-content:flex-end; gap:0; font-size:.68rem; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-top:10px}
+  .cat .cols span{width:64px; text-align:right}
+
+  .row{display:flex; align-items:baseline; gap:10px; padding:12px 0; border-bottom:1px dashed var(--line)}
+  .row .nm{flex:1; min-width:0}
+  .row .nm b{font-weight:600; font-size:.98rem}
+  .row .nm small{display:block; color:var(--muted); font-size:.8rem; margin-top:2px}
+  .row .pr{font-weight:600; font-variant-numeric:tabular-nums; white-space:nowrap}
+  .row .pr2{display:flex}
+  .row .pr2 span{width:64px; text-align:right; font-weight:600; font-variant-numeric:tabular-nums}
+  .tag{display:inline-block; font-size:.62rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; padding:.2em .55em; border-radius:999px; vertical-align:2px; margin-left:6px}
+  .tag.hot{background:var(--ember); color:var(--bg)}
+  .tag.wk{background:rgba(242,228,196,.12); color:var(--cream); border:1px solid var(--line)}
+
+  /* deals */
+  .deals{display:grid; gap:12px; margin-top:14px}
+  .deal{background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px}
+  .deal.student{background:linear-gradient(160deg,#2a1c12,#1c1814 60%); border-color:#5a3a1e}
+  .deal .top{display:flex; justify-content:space-between; align-items:flex-start; gap:12px}
+  .deal h3{font-family:var(--serif); font-weight:400; font-size:1.35rem; margin:0}
+  .deal .big{font-family:var(--serif); font-size:1.9rem; line-height:1; color:var(--cream); white-space:nowrap}
+  .deal.student .big{color:var(--ember); font-size:2.4rem}
+  .deal p{margin:8px 0 0; color:var(--cream-2); font-size:.88rem}
+  .deal .two{display:flex; gap:18px; margin-top:10px; font-size:.72rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted)}
+  .deal .two b{display:block; font-family:var(--serif); font-weight:400; font-size:1.35rem; color:var(--cream); letter-spacing:0; text-transform:none}
+  .deal .fine{font-size:.75rem; color:var(--muted); margin-top:8px}
+
+  /* traditional curries */
+  .curry{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; margin-top:12px}
+  .curry h3{margin:0; font-family:var(--serif); font-weight:400; font-size:1.25rem}
+  .curry p{margin:3px 0 10px; color:var(--muted); font-size:.8rem}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:6px 18px; font-size:.88rem}
+  .grid div{display:flex; justify-content:space-between; border-bottom:1px dotted var(--line); padding:3px 0}
+  .grid div span:last-child{font-weight:600; font-variant-numeric:tabular-nums}
+
+  .empty{display:none; text-align:center; color:var(--muted); padding:40px 0}
+  .hide{display:none !important}
+
+  footer{margin-top:30px; padding:24px 0 calc(100px + env(safe-area-inset-bottom)); border-top:1px solid var(--line); color:var(--muted); font-size:.8rem; text-align:center}
+  footer p{margin:4px 0}
+
+  .dock{position:fixed; left:0; right:0; bottom:0; z-index:30; display:flex; gap:10px; padding:10px 14px calc(10px + env(safe-area-inset-bottom)); background:rgba(14,12,10,.95); backdrop-filter:blur(10px); border-top:1px solid var(--line)}
+  .dock a{flex:1; display:flex; align-items:center; justify-content:center; gap:8px; text-decoration:none; font-weight:600; font-size:.92rem; padding:.9em; border-radius:999px}
+  .dock .c{background:var(--cream); color:var(--bg)}
+  .dock .d{box-shadow:inset 0 0 0 1.5px var(--cream); color:var(--cream)}
+  .dock svg{width:17px; height:17px}
+</style>
+</head>
+<body>
+
+<header class="hd">
+  <div class="wrap">
+    <img src="../assets/logo-badge.png" alt="My Kebabish, King of the Grill, since 2014">
+    <p><b>Menu</b> · All meat is halal · Formerly Apna Lahori Kebabish</p>
+  </div>
+</header>
+
+<div class="bar">
+  <div class="wrap">
+    <label class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search the menu, e.g. karahi" autocomplete="off">
+    </label>
+    <nav class="cats" id="cats"></nav>
+  </div>
+</div>
+
+<main class="wrap" id="menu">
+  <section class="cat" id="c-deals" data-cat>
+    <h2>Deals</h2>
+    <div class="deals">
+      <div class="deal student" data-s="student meal deal kebab roll chips drink">
+        <div class="top"><h3>Student Meal Deal</h3><div class="big">£6</div></div>
+        <p>Kebab roll, chips and a can.</p>
+        <div class="fine">Students only. Show valid student ID.</div>
+      </div>
+      <div class="deal" data-s="meal deal 1 chicken tikka papadums lamb curry chicken balti pilau rice naan coke">
+        <div class="top"><h3>Meal Deal 1</h3></div>
+        <p>Chicken tikka starter, 4 papadums & mango chutney, lamb curry, chicken balti, 1 pilau rice, 1 naan, salad, yoghurt sauce and 1.5L Coke.</p>
+        <div class="two"><div>Take out<b>£23.99</b></div><div>Eat in<b>£26.99</b></div></div>
+      </div>
+      <div class="deal" data-s="meal deal 2 chicken tikka seekh kebab papadums lamb madras chicken karahi veg pilau rice naan coke">
+        <div class="top"><h3>Meal Deal 2</h3></div>
+        <p>Chicken tikka starter, seekh kebab (2pcs), 6 papadums, red onion, lamb madras, chicken karahi, any veg dish, 2 pilau rice, 2 naan and 1.5L Coke.</p>
+        <div class="two"><div>Take out<b>£30.00</b></div><div>Eat in<b>£34.00</b></div></div>
+      </div>
+      <div class="deal" data-s="full lamb roast stuffed rice eggs kebab chips">
+        <div class="top"><h3>Full Lamb Roast</h3></div>
+        <p>A whole lamb stuffed with rice, eggs, kebab & chips.</p>
+        <div class="two"><div>Take out<b>£275</b></div><div>Eat in<b>£300</b></div></div>
+        <div class="fine">Order 24 hours in advance: 0161 832 9786</div>
+      </div>
+    </div>
+  </section>
+  <div id="body"></div>
+  <div class="empty" id="empty">No dishes match your search.</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b style="color:var(--cream-2)">My Kebabish</b> · 150 Cheetham Hill Road, Manchester M8 8PZ</p>
+    <p>Sun–Thu 12pm–11pm · Fri–Sat 12pm–1am</p>
+    <p>Outdoor catering, live BBQ & family hall (up to 60): 0161 832 9786</p>
+    <p style="margin-top:12px">Please tell staff about any allergies before ordering. Prices may change.</p>
+    <p><a href="../">mykebabish.co.uk</a></p>
+  </div>
+</footer>
+
+<div class="dock">
+  <a class="c" href="tel:01618329786"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call to order</a>
+  <a class="d" href="https://deliveroo.co.uk/menu/manchester/smedley/apna-lahori-kebabish" target="_blank" rel="noopener">Delivery</a>
+</div>
+
+<script src="../assets/menu-data.js"></script>
+<script>
+const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const tagFor = d => d && /weekend/i.test(d) ? ` <span class="tag wk">${esc(d)}</span>` : "";
+const sub = d => d && !/weekend/i.test(d) ? `<small>${esc(d)}</small>` : "";
+
+let html = "";
+for (const c of MENU) {
+  html += `<section class="cat" id="c-${c.id}" data-cat><h2>${c.name}</h2>${c.note ? `<p class="note">${esc(c.note)}</p>` : ""}`;
+  if (c.id === "traditional") {
+    html += TRAD.map(([n, d, ps]) => `<div class="curry" data-s="${esc((n+" "+d+" "+FILLINGS.join(" ")).toLowerCase())}">
+      <h3>${n}</h3><p>${esc(d)}</p>
+      <div class="grid">${ps.map((p, i) => `<div><span>${FILLINGS[i]}</span><span>${P(p)}</span></div>`).join("")}</div></div>`).join("");
+  } else if (c.sized) {
+    html += `<div class="cols"><span>Med</span><span>Large</span></div>` +
+      c.items.map(([n, m, l, d]) => `<div class="row" data-s="${esc((n+" "+(d||"")).toLowerCase())}">
+        <div class="nm"><b>${n}</b>${tagFor(d)}${sub(d)}</div><div class="pr2"><span>${P(m)}</span><span>${P(l)}</span></div></div>`).join("");
+  } else {
+    html += c.items.map(([n, p, d, hot]) => `<div class="row" data-s="${esc((n+" "+(d||"")).toLowerCase())}">
+      <div class="nm"><b>${n}</b>${hot ? ' <span class="tag hot">Popular</span>' : ""}${tagFor(d)}${sub(d)}</div><div class="pr">${P(p)}</div></div>`).join("");
+  }
+  html += `</section>`;
+}
+document.getElementById("body").innerHTML = html;
+
+const cats = [{id:"deals", name:"Deals"}, ...MENU];
+const catNav = document.getElementById("cats");
+catNav.innerHTML = cats.map(c => `<a href="#c-${c.id}">${c.name}</a>`).join("");
+const links = [...catNav.querySelectorAll("a")];
+
+// Highlight current section
+const io = new IntersectionObserver(es => es.forEach(en => {
+  if (!en.isIntersecting) return;
+  links.forEach(a => {
+    const on = a.getAttribute("href") === "#" + en.target.id;
+    a.classList.toggle("on", on);
+    if (on) catNav.scrollTo({left: a.offsetLeft - catNav.clientWidth/2 + a.clientWidth/2, behavior:"smooth"});
+  });
+}), {rootMargin:"-130px 0px -65% 0px"});
+document.querySelectorAll("[data-cat]").forEach(s => io.observe(s));
+
+// Search
+const q = document.getElementById("q"), empty = document.getElementById("empty");
+q.addEventListener("input", () => {
+  const t = q.value.trim().toLowerCase();
+  let any = false;
+  document.querySelectorAll("[data-cat]").forEach(sec => {
+    let n = 0;
+    sec.querySelectorAll("[data-s]").forEach(el => {
+      const hit = !t || el.dataset.s.includes(t) || sec.querySelector("h2").textContent.toLowerCase().includes(t);
+      el.classList.toggle("hide", !hit); if (hit) n++;
+    });
+    sec.classList.toggle("hide", n === 0); if (n) any = true;
+  });
+  empty.style.display = any ? "none" : "block";
+});
+</script>
+</body>
+</html>
