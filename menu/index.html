@@ -11,11 +11,14 @@
 <meta property="og:description" content="Grills, kebabs, karahi, curries & biryani. Halal, Cheetham Hill, Manchester.">
 <meta property="og:image" content="https://mykebabish.co.uk/assets/share.jpg">
 <meta property="og:url" content="https://mykebabish.co.uk/menu/">
-<link rel="icon" href="../assets/logo-round.png">
-<link rel="apple-touch-icon" href="../assets/logo-round.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="preload" href="../assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-serif-display.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;src:url(../assets/fonts/inter.woff2) format("woff2")}
+@font-face{font-family:"DM Serif Display";font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/dm-serif-display.woff2) format("woff2")}
+</style>
 <style>
   :root{
     --bg:#0e0c0a; --bg-2:#15120f; --card:#1c1814; --line:#2e2822;
@@ -31,7 +34,7 @@
 
   header.hd{text-align:center; padding:26px 0 8px;
     background:radial-gradient(500px 260px at 50% 30%, rgba(224,134,47,.16), transparent 70%)}
-  header.hd img{width:190px; margin:0 auto; display:block}
+  header.hd img{width:190px; height:auto; margin:0 auto; display:block}
   header.hd p{margin:10px 0 0; color:var(--muted); font-size:.85rem}
   header.hd p b{color:var(--cream-2); font-weight:500}
 
@@ -101,7 +104,7 @@
 
 <header class="hd">
   <div class="wrap">
-    <img src="../assets/logo-badge.png" alt="My Kebabish, King of the Grill, since 2014">
+    <img src="../assets/logo-badge.webp" width="660" height="500" fetchpriority="high" alt="My Kebabish, King of the Grill, since 2014">
     <p><b>Menu</b> · All meat is halal · Formerly Apna Lahori Kebabish</p>
   </div>
 </header>

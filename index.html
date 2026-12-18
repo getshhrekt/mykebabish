@@ -17,7 +17,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="apple-touch-icon" href="assets/logo-round.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -54,10 +54,13 @@
   }
 }
 </script>
-<link rel="icon" href="assets/logo-round.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/dm-serif-display.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;src:url(assets/fonts/inter.woff2) format("woff2")}
+@font-face{font-family:"DM Serif Display";font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/dm-serif-display.woff2) format("woff2")}
+</style>
 <style>
   :root{
     --bg:#0e0c0a; --bg-2:#15120f; --card:#1c1814; --line:#2e2822;
@@ -71,7 +74,7 @@
   html{scroll-behavior:smooth; scroll-padding-top:76px}
   body{margin:0; background:var(--bg); color:var(--cream); font-family:var(--sans); line-height:1.55; -webkit-font-smoothing:antialiased}
   a{color:inherit}
-  img{max-width:100%; display:block}
+  img{max-width:100%; height:auto; display:block}
   .wrap{max-width:1160px; margin:0 auto; padding:0 20px}
   h1,h2,h3{font-family:var(--serif); font-weight:400; line-height:1.1; margin:0}
   .eyebrow{font-size:.75rem; letter-spacing:.18em; text-transform:uppercase; color:var(--ember); font-weight:600}
@@ -274,7 +277,7 @@
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="assets/logo-round.png" alt=""><span>My Kebabish</span></a>
+    <a class="brand" href="#top"><img src="assets/logo-round-sm.webp" width="42" height="42" alt=""><span>My Kebabish</span></a>
     <nav class="links">
       <a href="#deals">Deals</a><a href="#menu">Menu</a><a href="#story">Our story</a><a href="#catering">Catering</a><a href="#visit">Visit</a>
     </nav>
@@ -302,7 +305,7 @@
         </div>
         <div class="facts"><span>Open daily from 12pm</span><span>Family hall for 60</span><span>Outdoor catering</span></div>
       </div>
-      <img class="hero-logo" src="assets/logo-badge.png" alt="My Kebabish — King of the Grill, since 2014">
+      <img class="hero-logo" src="assets/logo-badge.webp" width="660" height="500" fetchpriority="high" alt="My Kebabish — King of the Grill, since 2014">
     </div>
   </section>
 
@@ -384,7 +387,7 @@
       <div class="timeline">
         <div class="old">Apna Lahori<br>Kebabish</div>
         <div class="arrow">→</div>
-        <img src="assets/logo-round.png" alt="My Kebabish logo">
+        <img src="assets/logo-round.webp" width="360" height="360" loading="lazy" alt="My Kebabish logo">
       </div>
     </div>
   </section>
@@ -439,7 +442,7 @@
 
 <footer>
   <div class="wrap">
-    <div style="display:flex;gap:14px;align-items:center"><img src="assets/logo-round.png" alt=""><div>My Kebabish, formerly Apna Lahori Kebabish<br>150 Cheetham Hill Road, Manchester M8 8PZ</div></div>
+    <div style="display:flex;gap:14px;align-items:center"><img src="assets/logo-round-sm.webp" width="56" height="56" loading="lazy" alt=""><div>My Kebabish, formerly Apna Lahori Kebabish<br>150 Cheetham Hill Road, Manchester M8 8PZ</div></div>
     <div style="max-width:34em">If you have a food allergy or intolerance, please tell our staff before ordering. Prices may change without notice.</div>
   </div>
 </footer>
