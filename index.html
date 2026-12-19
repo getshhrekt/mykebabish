@@ -133,7 +133,7 @@
   .sec-head h2{font-size:clamp(2rem,4vw,2.8rem); margin-top:6px}
 
   /* Featured */
-  .featured{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+  .featured{display:grid; grid-template-columns:repeat(2,1fr); gap:18px}
   .feat{position:relative; background:var(--card); border:1px solid var(--line); border-radius:var(--r); padding:26px; display:flex; flex-direction:column; overflow:hidden}
   .feat .tag{align-self:flex-start; font-size:.72rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; padding:.45em .8em; border-radius:999px; background:rgba(224,134,47,.14); color:var(--ember)}
   .feat h3{font-size:1.9rem; margin:16px 0 8px}
@@ -164,6 +164,17 @@
   .deal.roast .two div b{color:var(--bg)}
   .deal.roast .btn{background:var(--bg); color:var(--cream)}
   @media (max-width:960px){ .deals{grid-template-columns:1fr} }
+  /* Student deal band */
+  .student-head{margin:44px 0 14px}
+  .student-head h2{font-size:clamp(1.7rem,3.4vw,2.2rem); margin-top:6px}
+  .student-band{display:flex; align-items:center; gap:28px; background:linear-gradient(120deg,#2a1c12 0%,#1c1814 60%); border:1px solid #5a3a1e; border-radius:var(--r); padding:24px 28px}
+  .student-band .txt{flex:1}
+  .student-band .tag{display:inline-block; font-size:.72rem; font-weight:700; letter-spacing:.12em; text-transform:uppercase; padding:.45em .8em; border-radius:999px; background:var(--ember); color:var(--bg)}
+  .student-band h3{font-size:1.7rem; margin:12px 0 6px}
+  .student-band p{margin:0; color:var(--cream-2); font-size:.95rem}
+  .student-band .fine{font-size:.78rem; color:var(--muted); margin-top:8px}
+  .student-band .price{font-family:var(--serif); font-size:4rem; line-height:1; color:var(--ember)}
+  @media (max-width:760px){ .student-band{flex-direction:column; align-items:stretch; gap:14px; padding:22px} .student-band .price{font-size:3.2rem} }
 
   /* Menu */
   #menu{background:var(--bg-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
@@ -315,15 +326,6 @@
         <div><div class="eyebrow">Grill favourites &amp; deals</div><h2>Family Deals</h2></div>
       </div>
       <div class="featured">
-        <article class="feat student">
-          <span class="tag">Students only</span>
-          <h3>Student Meal Deal</h3>
-          <p>A kebab roll, a portion of chips and a can of your choice. Built for the end of a long lecture.</p>
-          <div class="price">£6</div>
-          <button class="btn btn-cream" data-order="Student Meal Deal" data-price="6.00" data-student>Order the deal</button>
-          <div class="fine">Show valid student ID when you collect.</div>
-        </article>
-
         <article class="feat">
           <span class="tag">House favourite</span>
           <h3>Mix Grill</h3>
@@ -363,6 +365,18 @@
           <p>A whole lamb stuffed with rice, eggs, kebab and chips. For weddings, gatherings and big celebrations. Smaller group? Try the Full Lamb Leg Roast with rice & veg, £90.</p>
           <div class="two"><div>Take out<b>£275</b></div><div>Eat in<b>£300</b></div><a class="btn btn-sm" href="tel:01618329786">Call to book</a></div>
         </div>
+      </div>
+
+      <div class="student-head" id="student"><div class="eyebrow">Students only</div><h2>Student Deal</h2></div>
+      <div class="student-band">
+        <div class="txt">
+          <span class="tag">Valid student ID</span>
+          <h3>Student Meal Deal</h3>
+          <p>A kebab roll, a portion of chips and a can of your choice. Built for the end of a long lecture.</p>
+          <div class="fine">Collection or eat in. Show valid student ID.</div>
+        </div>
+        <div class="price">£6</div>
+        <button class="btn btn-cream" data-order="Student Meal Deal" data-price="6.00" data-student>Order the deal</button>
       </div>
     </div>
   </section>

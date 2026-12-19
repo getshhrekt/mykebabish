@@ -123,11 +123,6 @@
   <section class="cat" id="c-deals" data-cat>
     <h2>Family Deals</h2>
     <div class="deals">
-      <div class="deal student" data-s="student meal deal kebab roll chips drink">
-        <div class="top"><h3>Student Meal Deal</h3><div class="big">£6</div></div>
-        <p>Kebab roll, chips and a can.</p>
-        <div class="fine">Students only. Show valid student ID.</div>
-      </div>
       <div class="deal" data-s="meal deal 1 chicken tikka papadums lamb curry chicken balti pilau rice naan coke">
         <div class="top"><h3>Meal Deal 1</h3></div>
         <p>Chicken tikka starter, 4 papadums & mango chutney, lamb curry, chicken balti, 1 pilau rice, 1 naan, salad, yoghurt sauce and 1.5L Coke.</p>
@@ -143,6 +138,16 @@
         <p>A whole lamb stuffed with rice, eggs, kebab & chips.</p>
         <div class="two"><div>Take out<b>£275</b></div><div>Eat in<b>£300</b></div></div>
         <div class="fine">Order 24 hours in advance: 0161 832 9786</div>
+      </div>
+    </div>
+  </section>
+  <section class="cat" id="c-student" data-cat>
+    <h2>Student Deal</h2>
+    <div class="deals">
+      <div class="deal student" data-s="student meal deal kebab roll chips drink">
+        <div class="top"><h3>Student Meal Deal</h3><div class="big">£6</div></div>
+        <p>Kebab roll, chips and a can.</p>
+        <div class="fine">Students only. Show valid student ID.</div>
       </div>
     </div>
   </section>
@@ -191,7 +196,7 @@ for (const c of MENU) {
 }
 document.getElementById("body").innerHTML = html;
 
-const cats = [{id:"deals", name:"Family Deals"}, ...MENU];
+const cats = [{id:"deals", name:"Family Deals"}, {id:"student", name:"Student Deal"}, ...MENU];
 const catNav = document.getElementById("cats");
 catNav.innerHTML = cats.map(c => `<a href="#c-${c.id}">${c.name}</a>`).join("");
 const links = [...catNav.querySelectorAll("a")];
